@@ -21,26 +21,24 @@ void main(){
 			adj[i][j]=0;
 		}
 	}
+	
 	printf("Enter number of edges : ");
 	scanf("%d",&e);
-	
 	printf("Enter edges as (u v) :\n");
 	for(int i=0;i<e;i++){
 		scanf("%d%d",&u,&v);
 		if(u<0||u>=n||v<0||v>=n){
 			printf("Invalid edge. Try again \n");
 			i--;
-			continue;
-			
+			continue;		
 		}
 		adj[u][v]=1;
 		adj[v][u]=1;
 	}
+	
 	printf("Enter starting vertex : ");
 	scanf("%d",&start);
-	
 	printf("BFS Traversal \n");
 	dfs(n,adj,visited,start);
 	printf("\n");
-	 
 }

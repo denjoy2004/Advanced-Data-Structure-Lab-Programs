@@ -1,3 +1,4 @@
+
 #include <stdio.h>
 void bfs(int n, int adj[n][n],int start){
 	int visited[n];
@@ -16,7 +17,7 @@ void bfs(int n, int adj[n][n],int start){
 		for(int i=0;i<n;i++){
 			if(adj[v][i]==1&&!visited[i]){
 				visited[i]=1;
-				queue[rear++]=1;
+				queue[rear++]=i;
 			}
 		}
 	}
